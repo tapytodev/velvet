@@ -1,0 +1,9 @@
+export { navData } from './nav.data';
+export { heroData } from './hero.data';
+export { conceptData } from './concept.data';
+export { galleryData } from './gallery.data';
+export { locationData } from './location.data';
+export { footerData } from './footer.data';
+export { aboutData } from './about.data';
+export { contactData } from './contact.data';
+export { seoData } from './seo.data';
